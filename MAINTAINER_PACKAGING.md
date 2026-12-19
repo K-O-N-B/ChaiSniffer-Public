@@ -25,12 +25,12 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\build-host.ps1
 
 ## 2. 组装发布 zip
 
-建议文件名：`ChaiSniffer-Host-Windows-x64-v0.9.17.zip`
+建议文件名：`ChaiSniffer-Host-Windows-x64-v0.9.18.zip`
 
 zip 根目录结构：
 
 ```text
-ChaiSniffer-Host-Windows-x64-v0.9.17/
+ChaiSniffer-Host-Windows-x64-v0.9.18/
   README.txt
   native-host/
     host.cmd
@@ -46,7 +46,7 @@ ChaiSniffer-Host-Windows-x64-v0.9.17/
 
 **校验：**
 
-- `host.exe` SHA256 与构建产物一致（v0.9.17：`E54CB8466C7B962593724F31C7541404047038FCE893E744000D4D02D58F5B24`）
+- `host.exe` SHA256 与构建产物一致（v0.9.18：`98D496C58910DBE4B3C91370E6C410B90F9EDD339AE384BD77CE9DD9FEA0FA21`）
 - zip 内 `*.py` 数量为 0
 - 可选：Native Messaging 帧测 `PING` / `CONFIGURE_DOWNLOAD_DIR`
 
@@ -55,10 +55,10 @@ ChaiSniffer-Host-Windows-x64-v0.9.17/
 ## 3. 创建 GitHub Release
 
 1. 仓库：`K-O-N-B/ChaiSniffer-Public`
-2. Tag：`host-v0.9.17`（与扩展主版本对齐）
-3. Title：`Windows Native Host + Extension v0.9.17`
-4. 正文：见 `RELEASE_NOTES/v0.9.17.md` / 私有 `dist-release/RELEASE-host-v0.9.17.md`
-5. 上传：`ChaiSniffer-Host-Windows-x64-v0.9.17.zip`；可选附带侧载用 `ChaiSniffer-Extension-v0.9.17.zip`
+2. Tag：`host-v0.9.18`（与扩展主版本对齐）
+3. Title：`Windows Native Host + Extension v0.9.18`
+4. 正文：见 `RELEASE_NOTES/v0.9.18.md`
+5. 上传：`ChaiSniffer-Host-Windows-x64-v0.9.18.zip`；可选附带侧载用 `ChaiSniffer-Extension-v0.9.18.zip`
 
 ---
 

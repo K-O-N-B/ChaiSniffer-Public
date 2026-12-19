@@ -1,7 +1,7 @@
 # Edge Partner Center — 字段复制区
 
 > 打开 [Partner Center → 你的扩展 → Store listing](https://partner.microsoft.com/dashboard/microsoftedge/overview) 后，按字段粘贴。  
-> **版本：** 0.9.16
+> **版本：** 0.9.18
 
 ---
 
@@ -137,5 +137,5 @@ https://github.com/K-O-N-B/ChaiSniffer-Public
 
 ## Package（上传包）
 
-上传文件：`ChaiSniffer-Extension-v0.9.16.zip`  
-（维护者仓库 `dist-release/`，根目录含 `manifest.json`，version `0.9.16`）
+上传文件：`ChaiSniffer-Extension-v0.9.18.zip`  
+（维护者仓库 `dist-release/`，根目录含 `manifest.json`，version `0.9.18`）

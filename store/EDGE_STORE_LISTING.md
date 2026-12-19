@@ -1,6 +1,6 @@
 # Edge 商店上架文案（审核用）
 
-> **扩展版本：** 0.9.16  
+> **扩展版本：** 0.9.18  
 > 复制到 Partner Center → 见 [EDGE_PARTNER_FIELDS.md](./EDGE_PARTNER_FIELDS.md)（字段级复制）  
 > 提交步骤 → [EDGE_SUBMISSION_CHECKLIST.md](./EDGE_SUBMISSION_CHECKLIST.md)  
 > 认证说明 → [EDGE_REVIEW_NOTES.md](./EDGE_REVIEW_NOTES.md)  
@@ -84,7 +84,7 @@ Tested on Windows 10/11 with Microsoft Edge Stable.
 完整英文步骤见 [EDGE_REVIEW_NOTES.md](./EDGE_REVIEW_NOTES.md)。摘要：
 
 1. 安装扩展；
-2. 从 https://github.com/K-O-N-B/ChaiSniffer-Public/releases/latest 下载 Windows 辅助应用 zip（建议 v0.9.14.1+）；
+2. 从 https://github.com/K-O-N-B/ChaiSniffer-Public/releases/tag/host-v0.9.18 下载 Windows 辅助应用 zip；
 3. 运行 `setup-bridge.cmd` 并粘贴设置页扩展 ID；
 4. 设置 → **运行完整自检**；
 5. 打开含公开 HLS 的测试页验证 Popup、浮动图标（可选）与下载。
